@@ -135,6 +135,7 @@ We encourage you to add your Isaac Sim–related work to this list! You can
 
 ## ⭐ Related awesome lists
 
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics and embodied AI development-resource guide.
 - [awesome-wheel-slam](https://github.com/sjtuyinjie/awesome-wheel-slam)  
 - [awesome-LiDAR-Visual-SLAM](https://github.com/sjtuyinjie/awesome-LiDAR-Visual-SLAM)  
 - [awesome-LiDAR-Camera-Calibration](https://github.com/Deephome/Awesome-LiDAR-Camera-Calibration)  
